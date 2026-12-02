@@ -2,7 +2,7 @@ import { runCommandThatTerminates, expect } from '@brillout/test-e2e'
 
 let err: any
 try {
-  await runCommandThatTerminates('pnpm run build')
+  await runCommandThatTerminates('pnpm exec vike build')
 } catch (err_) {
   err = err_
 }
