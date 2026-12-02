@@ -3,7 +3,8 @@
   "targetDefaults": {
     "build": {
       "cache": true,
-      "dependsOn": ["^build"]
+      "dependsOn": ["^build"],
+      "parallelism": false
     }
   },
   "nxCloudId": "6b107cab5e9202c81c8846d3",
