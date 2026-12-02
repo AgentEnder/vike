@@ -5,5 +5,7 @@
       "cache": true,
       "dependsOn": ["^build"]
     }
-  }
+  },
+  "nxCloudId": "6b107cab5e9202c81c8846d3",
+  "nxCloudUrl": "https://staging.nx.app"
 }
